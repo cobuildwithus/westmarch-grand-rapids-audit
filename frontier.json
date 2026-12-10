@@ -1,0 +1,12 @@
+{
+  "slug": "grand-rapids-audit",
+  "nodeId": "grand-rapids-audit",
+  "title": "Grand Rapids spending audit",
+  "shortLabel": "Grand Rapids audit",
+  "question": "Where does Grand Rapids's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-grand-rapids-audit",
+  "benchmarkToolsSha": null
+}
